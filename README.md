@@ -127,7 +127,6 @@ Create a `.env` file in the root directory and add your LLM API credentials:
 LLM_REST_URL=https://api.ai.it.ufl.edu/v1/chat/completions
 LLM_API_KEY=sk-your-api
 MODEL_NAME=nemotron-3-super-120b-a12b
-SYNTHESIS_MODEL_NAME=nemotron-3-super-120b-a12b
 ```
 ### 3. NLTK Data
 The first time you run the simulation, the code will automatically download the required NLTK `wordnet` corpus in the background. *(This only happens once, so the first launch may take an extra second while it downloads.)*
