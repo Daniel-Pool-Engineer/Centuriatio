@@ -1,0 +1,522 @@
+{
+    "meta": {
+        "timestamp": "2026-11-30_02-30-21",
+        "day": 3,
+        "social_metrics": {
+            "network_density": 0.524,
+            "total_unique_connections": 11,
+            "isolated_villagers_count": 0,
+            "cross_role_coordination_events": 6
+        }
+    },
+    "villagers": [
+        {
+            "id": "m1",
+            "name": "Maria",
+            "role": "citizen",
+            "reflection": "I felt a mix of curiosity and unease when Diego and I noticed the pulsing glow in the woods at night. This showed me that even familiar surroundings can hide surprises, reminding me to stay alert and trust my instincts.",
+            "lessons": [
+                "Next time, I will bring a flashlight and let someone know where I am going if I investigate strange lights after dark.",
+                "Next time, I will pause and assess any unusual sight before deciding to follow it, prioritizing safety over curiosity."
+            ],
+            "daily_summaries": [
+                "Day 1: I visited Dr. Ana this morning to discuss my headaches, fatigue, dizziness, and increased sleep. In the afternoon I worked at the office and then went to the grocery store to buy supplies for dinner. In the evening I returned home and rested after finishing my grocery shopping.",
+                "Day 2: I met Felix at the market this morning, where we talked about figs, pottery, and plans for tomorrow's craft fair. In the afternoon I checked my pantry and water supplies, making sure I had enough and began to conserve resources. When the power went out after dark, I stayed home, carefully using my stored food and water to last through the outage.",
+                "Day 3: I checked my pantry and water supplies, conserved food and water, and had a relaxed chat with Felix before heading to the office for my morning work. At 3\u202fp.m. I met Diego for coffee at the Main Street caf\u00e9, then returned to the office to finish my work. After work I came home to rest, continuing to conserve resources through the night."
+            ],
+            "task_history": [
+                "Day 1: Going to the office to work during the day.",
+                "Day 1: Going to the grocery store to buy supplies for dinner.",
+                "Day 1: Going home to rest after grocery shopping.",
+                "Day 1: Checking my emergency supplies to prepare for the power outage.",
+                "Day 1: Staying home to conserve energy during the night outage.",
+                "Day 1: Checking what food and water I have left at home.",
+                "Day 1: Staying at home to conserve resources during the night outage.",
+                "Day 1: Checking emergency supplies at home.",
+                "Day 1: Staying home to wait for daylight and conserve resources during the power outage.",
+                "Day 1: Checking my emergency supplies at home.",
+                "Day 1: Conserving energy by limiting use of lights and appliances during the outage.",
+                "Day 1: Checking pantry supplies to ensure we have enough food.",
+                "Day 2: Staying home after dark during the power outage.",
+                "Day 2: Checking my pantry and water supplies to ensure I have enough.",
+                "Day 2: Saving energy and resources until power returns.",
+                "Day 2: I check my pantry and water stores to see what I have left.",
+                "Day 2: Conserving food and water to make supplies last during the outage.",
+                "Day 2: Checking my pantry and water stores to see what I have left.",
+                "Day 2: Staying home to conserve resources during the nighttime power outage.",
+                "Day 2: Continuing to conserve food and water to last through the outage.",
+                "Day 3: I remain at home conserving resources through the night.",
+                "Day 3: Checking my pantry and water supplies to ensure I have enough for the outage.",
+                "Day 3: Conserving food and water to make supplies last through the outage.",
+                "Day 3: Going to the office to start my workday.",
+                "Day 3: Returning home after work to rest.",
+                "Day 3: Going to the office to work for the morning."
+            ],
+            "encounters": [
+                {
+                    "day": 1,
+                    "location": "Home A",
+                    "summary": "Conversation with Dr. Ana: 'Maria: Hi Dr. Ana, I've been feeling a bit off lately and wanted to check in with you. | Dr. Ana: Hello Maria, I'm glad you came in. How have you been feeling? | Maria: I've had some headaches and fatigue over the past few days, and I'm worried it might be something serious. I'd like to know if I should get any tests. | Dr. Ana: Let's go over your symptoms together and decide if any tests are needed. | Maria: I've also noticed a slight dizziness when I stand up, and I've been sleeping more than usual. | Dr. Ana: Thank you for sharing that, Maria. Have you noticed any changes in your vision, nausea, or any recent illnesses?'"
+                },
+                {
+                    "day": 1,
+                    "location": "Home A",
+                    "summary": "Conversation with Felix: 'Felix: Hey Maria, how's your night going? | Maria: It's been pretty calm, just winding down with a book. How about you? | Felix: Just taking it easy, planning my rounds for tomorrow. Want to join me for a quick drink after? | Maria: Sure, I'd love a drink. What do you have in mind? | Felix: How about we grab a coffee at the corner cafe? I hear they have a nice night blend. | Maria: Sounds good, let's meet there in a bit.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Felix: 'Felix: Hey Maria, how's your day going? Anything interesting happen at the market? | Maria: The market was lively today\u2014I snagged some ripe figs and admired a stall of handmade pottery. | Felix: Figs sound delicious\u2014did you try them yet? And the pottery stalls always catch my eye; any piece you liked? | Maria: I tried one fig\u2014so sweet and juicy\u2014and I fell for a beautiful blue\u2011glazed vase at the pottery stall. | Felix: That vase sounds lovely\u2014blue glaze is my favorite. Want to see if there's a similar piece at the craft fair tomorrow? | Maria: Sure, I\u2019d love to check out the craft fair tomorrow\u2014maybe I\u2019ll find another vase to match.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Diego: 'Diego: Hey Maria, did you hear about the new market opening downtown? | Maria: Yeah, I heard! Sounds exciting\u2014are you going to check it out? | Diego: I think I'll go check it out tomorrow morning\u2014want to come with me? | Maria: Sure, I'd love to! What time were you thinking? | Diego: How about 9\u202fa.m.? We can meet at the main entrance. | Maria: 9 a.m. works great for me\u2014see you at the main entrance!'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Diego: 'Diego: Hey Maria, did you notice the strange glow coming from the woods? | Maria: Yeah, I saw it too. It was weird, like a pulsing light. | Diego: Maybe we should check it out tomorrow morning, just to be safe. It could be nothing, or it could be something we need to worry about. | Maria: Sure, let's meet at sunrise. Stay safe tonight. | Diego: Alright, I'll see you then. Keep an eye out for anything unusual. | Maria: Will do. See you at sunrise.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Home A",
+                    "summary": "Conversation with Diego: 'Diego: Hi Maria. How's your day going? | Maria: It's going well, thanks! I just finished some chores. How's your day? | Diego: My day's going fine, just taking it easy at home. How about we meet up for a coffee later? | Maria: Sure, sounds nice! What time were you thinking? | Diego: How about 3 p.m. at the caf\u00e9 on Main Street? Does that work for you? | Maria: 3 p.m. works for me! See you then.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Home A",
+                    "summary": "Conversation with Felix: 'Maria: Hey Felix, how's your day going? | Felix: Hey Maria, it's going pretty good\u2014just finished some chores and now I'm taking a break. How about you? | Maria: I'm doing alright, just finished cleaning the kitchen. Did you get a chance to relax after your chores? | Felix: Yeah, I grabbed a coffee and just chilling on the porch. You? | Maria: Same, just sipping tea and watching the birds. | Felix: It's nice to just relax like this. Did you see any interesting birds today?'"
+                }
+            ]
+        },
+        {
+            "id": "v_ana",
+            "name": "Dr. Ana",
+            "role": "doctor",
+            "reflection": "I felt a deep sense of concern and empathy when Maria described her headaches and dizziness at her home on Day 1. I now understand how important it is to listen carefully to subtle symptoms because they can signal underlying issues in the village.",
+            "lessons": [
+                "Next time, I will schedule a follow\u2011up visit within 48\u202fhours for patients presenting with nonspecific symptoms like headaches, fatigue, or dizziness.",
+                "Next time, I will keep a quick\u2011reference checklist of common symptom clusters to aid rapid triage and decision\u2011making."
+            ],
+            "daily_summaries": [
+                "Day 1: I arrived at the hospital to start my shift, saw patients, and discussed Maria's symptoms and Ben's vitals update. During the afternoon I checked the hospital backup power status and secured medication supplies to prevent spoilage during a possible outage. After a full day of seeing patients and providing care, I went home to rest.",
+                "Day 2: I checked the hospital backup power status and noted the available runtime. I verified medication storage conditions to ensure nothing spoils during the outage. I documented my findings and prepared a report for the night shift.",
+                "Day 3: I started the morning by checking the hospital backup power status and securing medication supplies to prevent spoilage during the outage, while Carla reported that the generators were stable and passed their load bank test. In the afternoon I spoke with Ben about the patient's stable vitals, prepared for a light ambulation trial, and continued seeing patients and updating their charts. I spent the evening remaining at the hospital to monitor patients, provide routine care, and verify backup power readiness before ending my shift."
+            ],
+            "task_history": [
+                "Day 1: Going to the hospital to work.",
+                "Day 1: Working at the hospital to attend to patients.",
+                "Day 1: Going home after a day's work at the hospital.",
+                "Day 1: Going to the hospital to start my shift.",
+                "Day 1: Seeing patients at the hospital.",
+                "Day 1: Staying at the hospital to attend to patients.",
+                "Day 1: Seeing patients and providing care.",
+                "Day 1: Remaining at the hospital to attend to patients.",
+                "Day 1: Continuing to see patients at the hospital.",
+                "Day 1: Checking hospital backup power status.",
+                "Day 1: Securing medication supplies to prevent spoilage during the outage.",
+                "Day 1: Checking hospital backup power to ensure critical systems stay online.",
+                "Day 1: Protecting medication requiring refrigeration from power loss.",
+                "Day 1: Checking hospital backup power status.",
+                "Day 1: Protecting medication supplies from spoilage during the power outage.",
+                "Day 1: Continuing patient care and monitoring during the power outage.",
+                "Day 2: Checking hospital backup power status to assess available runtime.",
+                "Day 2: Verifying medication storage conditions to prevent spoilage during ongoing outage.",
+                "Day 2: Checking the hospital backup power to ensure critical systems remain operational.",
+                "Day 2: Securing medication supplies to prevent spoilage during the outage.",
+                "Day 2: Checking the hospital backup power status to ensure it can sustain critical equipment.",
+                "Day 3: Securing medication supplies to prevent spoilage during the outage.",
+                "Day 3: Checking hospital backup power to ensure critical systems remain operational.",
+                "Day 3: Securing medication supplies to prevent spoilage during the ongoing power outage.",
+                "Day 3: Seeing patients and updating their charts.",
+                "Day 3: Checking the hospital backup power status.",
+                "Day 3: Continuing to see patients and update charts.",
+                "Day 3: Checking backup power status to ensure readiness for any outage.",
+                "Day 3: Seeing patients and updating their charts.",
+                "Day 3: Remaining at the hospital to continue patient monitoring.",
+                "Day 3: Seeing patients and updating their charts.",
+                "Day 3: Staying at the hospital to continue monitoring patients.",
+                "Day 3: Seeing patients and providing routine care.",
+                "Day 3: Going to the electrical room to verify backup power status.",
+                "Day 3: Going to the hospital to see patients and provide care.",
+                "Day 3: Seeing patients and providing routine care at the hospital.",
+                "Day 3: Verifying medication storage to prevent spoilage."
+            ],
+            "encounters": [
+                {
+                    "day": 1,
+                    "location": "Home A",
+                    "summary": "Conversation with Maria: 'Maria: Hi Dr. Ana, I've been feeling a bit off lately and wanted to check in with you. | Dr. Ana: Hello Maria, I'm glad you came in. How have you been feeling? | Maria: I've had some headaches and fatigue over the past few days, and I'm worried it might be something serious. I'd like to know if I should get any tests. | Dr. Ana: Let's go over your symptoms together and decide if any tests are needed. | Maria: I've also noticed a slight dizziness when I stand up, and I've been sleeping more than usual. | Dr. Ana: Thank you for sharing that, Maria. Have you noticed any changes in your vision, nausea, or any recent illnesses?'"
+                },
+                {
+                    "day": 1,
+                    "location": "Hospital",
+                    "summary": "Conversation with Ben: 'Ben: Good morning, Dr. Ana. I wanted to update you on the patient's vitals from last night. | Dr. Ana: Thank you, Ben. Please share the vitals you recorded. | Ben: The patient's vitals were stable overnight: blood pressure 120/80, heart rate 72, respiratory rate 16, and oxygen saturation 98% on room air. | Dr. Ana: Thanks for the update. Everything looks good; let's continue monitoring and let me know if anything changes. | Ben: Will do. I'll keep monitoring and let you know immediately if anything changes. | Dr. Ana: Alright, thank you, Ben. Please keep me posted of any changes.'"
+                },
+                {
+                    "day": 1,
+                    "location": "Hospital",
+                    "summary": "Conversation with Ben: 'Dr. Ana: Hey Ben, how's the trauma victim doing? Any changes in vitals? | Ben: Vitals are stable\u2014blood pressure 110/70, heart rate 92, SpO\u2082 98% on room air. No new bleeding observed. | Dr. Ana: Thanks, Ben. Let's keep an eye on his neuro status and get a head CT if he shows any change. | Ben: Will keep a close watch on his neuro status and let you know right away if anything changes. | Dr. Ana: Thanks, Ben. I'll review his labs and get back to you if anything changes. | Ben: Sure thing, Dr. Ana. I'll keep monitoring and alert you immediately if anything changes.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Hospital",
+                    "summary": "Conversation with Ben: 'Dr. Ana: Hi Ben, how are the patient's vitals looking today? | Ben: Vitals are stable: heart rate 78, blood pressure 120/80, SpO2 96% on room air. | Dr. Ana: Glad to hear they're stable. Let's keep monitoring and consider a light ambulation trial later today. | Ben: Sure, I'll prepare the patient for a light ambulation trial later and keep an eye on any changes. | Dr. Ana: Excellent, thanks Ben. I'll check back after the ambulation to see how they tolerate it. | Ben: Will do, Dr. Ana. I'll let you know how the ambulation goes.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Electrical",
+                    "summary": "Conversation with Carla: 'Dr. Ana: Hey Carla, how's the electrical system looking today? | Carla: All circuits are stable, no faults detected. Just routine checks on the backup generators. | Dr. Ana: Great, thanks for the update. Anything else I should know about the generators? | Carla: The backup generators passed their load bank test and are running at optimal output. I'll keep an eye on fuel levels and let you know if anything changes. | Dr. Ana: Thanks, Carla. Please keep me informed if anything changes with the generators or if you need any help on the medical side. | Carla: Will do, Dr. Ana. I\u2019ll let you know right away if anything changes.'"
+                }
+            ]
+        },
+        {
+            "id": "v_ben",
+            "name": "Ben",
+            "role": "first_responder",
+            "reflection": "I felt a surge of relief and pride when Carla and I finally reset the tripped breaker in the electrical room at night and saw it hold steady. This showed me how crucial clear communication and quick teamwork are, whether I'm monitoring a patient's vitals or securing an electrical panel.",
+            "lessons": [
+                "Next time, I will keep a flashlight and torque wrench readily accessible in the truck.",
+                "Next time, I will double\u2011check breaker status before assuming it's safe."
+            ],
+            "daily_summaries": [
+                "Day 1: I performed routine equipment checks at the fire station in the morning and then patrolled the hospital to ensure safety and look for anyone needing assistance. In the afternoon, I checked the hospital for residents who needed help and updated Dr. Ana on the patient's stable vitals. By evening, I patrolled the hospital again to identify any power-related issues and assisted patients as needed.",
+                "Day 2: I went to the electrical plant in the morning to ask about power restoration. In the afternoon I checked the facility for any residents who needed assistance during the outage. In the evening I visited the hospital to check on patients affected by the power loss.",
+                "Day 3: I went to the hospital this morning to check on patients affected by the power outage and reviewed their vitals with Doctor Ana. In the afternoon I prepared the patient for a light ambulation trial, monitored their response, and reported back to Doctor Ana. Later I headed to the grocery store to patrol and assist residents who needed help before finishing my shift."
+            ],
+            "task_history": [
+                "Day 1: Performing routine equipment checks at the fire station.",
+                "Day 1: Patrolling the hospital to ensure safety and check for any assistance needed.",
+                "Day 1: Checking hospital for any residents needing assistance.",
+                "Day 1: Patrolling the hospital to check for any power-related issues and assist patients.",
+                "Day 2: Going to the electrical plant to inquire about power restoration.",
+                "Day 2: Checking for residents needing assistance at the electrical facility during the power outage.",
+                "Day 2: Going to the hospital to check on patients during the outage.",
+                "Day 2: Going to the electrical plant to ask when power will be restored.",
+                "Day 3: Going to the hospital to check on patients affected by the outage.",
+                "Day 3: Going to the grocery store to patrol and check for residents needing assistance.",
+                "Day 3: Returning to police station to resume normal duties."
+            ],
+            "encounters": [
+                {
+                    "day": 1,
+                    "location": "Hospital",
+                    "summary": "Conversation with Dr. Ana: 'Ben: Good morning, Dr. Ana. I wanted to update you on the patient's vitals from last night. | Dr. Ana: Thank you, Ben. Please share the vitals you recorded. | Ben: The patient's vitals were stable overnight: blood pressure 120/80, heart rate 72, respiratory rate 16, and oxygen saturation 98% on room air. | Dr. Ana: Thanks for the update. Everything looks good; let's continue monitoring and let me know if anything changes. | Ben: Will do. I'll keep monitoring and let you know immediately if anything changes. | Dr. Ana: Alright, thank you, Ben. Please keep me posted of any changes.'"
+                },
+                {
+                    "day": 1,
+                    "location": "Hospital",
+                    "summary": "Conversation with Dr. Ana: 'Dr. Ana: Hey Ben, how's the trauma victim doing? Any changes in vitals? | Ben: Vitals are stable\u2014blood pressure 110/70, heart rate 92, SpO\u2082 98% on room air. No new bleeding observed. | Dr. Ana: Thanks, Ben. Let's keep an eye on his neuro status and get a head CT if he shows any change. | Ben: Will keep a close watch on his neuro status and let you know right away if anything changes. | Dr. Ana: Thanks, Ben. I'll review his labs and get back to you if anything changes. | Ben: Sure thing, Dr. Ana. I'll keep monitoring and alert you immediately if anything changes.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Electrical",
+                    "summary": "Conversation with Carla: 'Ben: Hey Carla, how's the panel looking? Need any help with the wiring? | Carla: The panel's good, just need to tighten a few connections on the breaker side. Could you grab the torque wrench from the truck? | Ben: Sure thing, I'll grab the torque wrench from the truck and be right back. | Carla: Thanks, Ben. Bring it over when you can. | Ben: On my way, I'll be back with the wrench in a minute. | Carla: Thanks, Ben. Just hand it over when you get here and I'll tighten the connections.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Electrical",
+                    "summary": "Conversation with Carla: 'Ben: Hey Carla, is the main breaker still tripped? Do you need any help securing the area? | Carla: The breaker's still tripped. I could use a hand checking the panel and securing the area. | Ben: Sure thing\u2014I'll grab a flashlight and we can check the panel together. Let me know if you need anything else while we secure the area. | Carla: Thanks, Ben. Let's check if it's just an overload or if there's a fault. | Ben: Alright, I\u2019ve got the flashlight\u2014let\u2019s see if any breakers are warm or if there\u2019s any burnt smell. | Carla: I don't see any obvious heat or smell, but let's reset the breaker and see if it holds.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Hospital",
+                    "summary": "Conversation with Dr. Ana: 'Dr. Ana: Hi Ben, how are the patient's vitals looking today? | Ben: Vitals are stable: heart rate 78, blood pressure 120/80, SpO2 96% on room air. | Dr. Ana: Glad to hear they're stable. Let's keep monitoring and consider a light ambulation trial later today. | Ben: Sure, I'll prepare the patient for a light ambulation trial later and keep an eye on any changes. | Dr. Ana: Excellent, thanks Ben. I'll check back after the ambulation to see how they tolerate it. | Ben: Will do, Dr. Ana. I'll let you know how the ambulation goes.'"
+                }
+            ]
+        },
+        {
+            "id": "v_carla",
+            "name": "Carla",
+            "role": "electrician",
+            "reflection": "I felt a deep sense of relief and camaraderie when Ben and I reset the tripped breaker together in the electrical room at night. I now understand that trusting my teammates and communicating clearly is essential for keeping the village\u2019s power safe.",
+            "lessons": [
+                "Next time, I will keep a spare torque wrench and screwdriver in my tool belt.",
+                "Next time, I will perform a quick visual inspection of the panel before resetting any breaker to catch hidden faults."
+            ],
+            "daily_summaries": [
+                "Day 1: I met Felix, introduced myself as the electrician, and we checked his breaker panel together before heading to the electrical plant to start my shift. At the plant I performed routine maintenance, inspected the inventory of spare parts, and later went to the grocery to buy food. Returning to the plant I inspected the system for the outage cause, verified that replacement parts had arrived, and checked for any faults.",
+                "Day 2: I checked the supplies and inspected the electrical plant this morning to locate the fault causing the outage. In the afternoon, I secured the repair area for safety and kept verifying whether the replacement part had arrived. By evening, I ordered the missing part after confirming it had not yet been delivered.",
+                "Day 3: I checked the supplies and saw that the replacement part had arrived, so I restored power to the village and then returned home. I went to the electrical plant to continue the outage repairs, checked the supplies again for the ordered part, and inspected the plant for any issues. I finished my work, ensured everything was running smoothly, and headed back to rest for the night."
+            ],
+            "task_history": [
+                "Day 1: Going to the electrical plant to start work.",
+                "Day 1: Performing routine maintenance at the electrical plant.",
+                "Day 1: Checking inventory of spare parts at the electrical plant.",
+                "Day 1: Inspecting the plant for any issues.",
+                "Day 1: Continuing work at the electrical plant.",
+                "Day 1: Going to the grocery to buy food.",
+                "Day 1: Going to the electrical plant to start work.",
+                "Day 1: Inspecting the electrical plant to identify the cause of the outage.",
+                "Day 1: Checking supplies to see if the replacement part has arrived.",
+                "Day 1: Inspecting the electrical plant for faults.",
+                "Day 1: Checking if the replacement part has arrived.",
+                "Day 1: Inspecting the electrical plant to identify faults causing the outage.",
+                "Day 1: Checking if the replacement part has arrived.",
+                "Day 1: Inspecting the electrical plant for faults and tripped breakers.",
+                "Day 1: Checking if the replacement part has arrived at the plant.",
+                "Day 1: Inspecting the electrical plant to locate the fault causing the outage.",
+                "Day 1: Maintaining a safe repair area at the electrical plant.",
+                "Day 1: Waiting for replacement part to arrive before restoring power.",
+                "Day 1: Checking if the needed replacement part has arrived.",
+                "Day 1: Inspecting the electrical plant to locate the outage source.",
+                "Day 2: Checking supplies for the needed replacement part.",
+                "Day 2: Inspecting the electrical plant to locate the fault causing the outage.",
+                "Day 2: Checking if the replacement part has arrived at the plant.",
+                "Day 2: Ensuring the repair area is safe while awaiting the replacement part.",
+                "Day 2: Checking supplies to see if the replacement part has arrived.",
+                "Day 2: Inspecting the electrical plant for faults while waiting for the replacement part.",
+                "Day 2: Checking if the replacement part has arrived.",
+                "Day 2: Ordering the missing replacement part for the electrical plant.",
+                "Day 2: Checking if replacement parts have arrived.",
+                "Day 2: Keeping the repair area secure while waiting for the replacement part.",
+                "Day 3: Checking supplies to see if the replacement part has arrived.",
+                "Day 3: Restoring power to the village now that the replacement part has arrived.",
+                "Day 3: Returning home after restoring power to the village.",
+                "Day 3: Going to the electrical plant to continue work on the outage repairs.",
+                "Day 3: Checking supplies to see if the ordered part has arrived.",
+                "Day 3: Inspecting the electrical plant for any issues.",
+                "Day 3: Checking supplies to ensure we have necessary components for any upcoming repairs."
+            ],
+            "encounters": [
+                {
+                    "day": 1,
+                    "location": "Home B",
+                    "summary": "Conversation with Felix: 'Carla: Hey Felix, I'm Carla, the electrician. I heard you might need some wiring checked\u2014can I take a look? | Felix: Sure, Carla. Come on in and let me know what you find. | Carla: Alright, let's start by checking the breaker panel and see if any outlets are faulty. | Felix: Sounds good, let's start with the breaker panel. | Carla: Okay, let me open the panel and see if any breakers are tripped or showing wear. | Felix: Anything look off so far, or should we move on to the outlets?'"
+                },
+                {
+                    "day": 2,
+                    "location": "Electrical",
+                    "summary": "Conversation with Ben: 'Ben: Hey Carla, how's the panel looking? Need any help with the wiring? | Carla: The panel's good, just need to tighten a few connections on the breaker side. Could you grab the torque wrench from the truck? | Ben: Sure thing, I'll grab the torque wrench from the truck and be right back. | Carla: Thanks, Ben. Bring it over when you can. | Ben: On my way, I'll be back with the wrench in a minute. | Carla: Thanks, Ben. Just hand it over when you get here and I'll tighten the connections.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Electrical",
+                    "summary": "Conversation with Ben: 'Ben: Hey Carla, is the main breaker still tripped? Do you need any help securing the area? | Carla: The breaker's still tripped. I could use a hand checking the panel and securing the area. | Ben: Sure thing\u2014I'll grab a flashlight and we can check the panel together. Let me know if you need anything else while we secure the area. | Carla: Thanks, Ben. Let's check if it's just an overload or if there's a fault. | Ben: Alright, I\u2019ve got the flashlight\u2014let\u2019s see if any breakers are warm or if there\u2019s any burnt smell. | Carla: I don't see any obvious heat or smell, but let's reset the breaker and see if it holds.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Home A",
+                    "summary": "Conversation with Diego: 'Diego: Hey Carla, I noticed the lights flickering in the kitchen. Could you take a look? | Carla: Sure thing, Diego. I'll head to the kitchen and see what's causing the flicker. | Diego: Thanks, Carla. Let me know if you need any help. | Carla: I'm in the kitchen now, checking the fixture and wiring for any loose connections. | Diego: Anything you find, or do you need a hand? | Carla: I found a loose wire at the switch; I'll tighten it now. If you have a screwdriver handy, could you pass it?'"
+                },
+                {
+                    "day": 3,
+                    "location": "Electrical",
+                    "summary": "Conversation with Dr. Ana: 'Dr. Ana: Hey Carla, how's the electrical system looking today? | Carla: All circuits are stable, no faults detected. Just routine checks on the backup generators. | Dr. Ana: Great, thanks for the update. Anything else I should know about the generators? | Carla: The backup generators passed their load bank test and are running at optimal output. I'll keep an eye on fuel levels and let you know if anything changes. | Dr. Ana: Thanks, Carla. Please keep me informed if anything changes with the generators or if you need any help on the medical side. | Carla: Will do, Dr. Ana. I\u2019ll let you know right away if anything changes.'"
+                }
+            ]
+        },
+        {
+            "id": "v_diego",
+            "name": "Diego",
+            "role": "citizen",
+            "reflection": "I felt a mix of curiosity and unease when Maria and I noticed the strange pulsing glow coming from the woods behind our houses at night. I now understand that the village holds hidden mysteries that require us to look out for each other and stay vigilant.",
+            "lessons": [
+                "Next time, I will bring a flashlight and inform a neighbor before investigating any unusual lights.",
+                "Next time, I will check with the village council or long\u2011time residents about any known local phenomena before heading out."
+            ],
+            "daily_summaries": [
+                "Day 1: I started my morning by chatting with Elena over coffee before heading into our meeting. In the afternoon I met Felix at the grocery store, where he helped me reach the top shelf and grabbed cereal and canned beans for me. I spent the evening working at the office, finishing up the report and preparing for tomorrow.",
+                "Day 2: I talked with Elena about the storm warning, then we grabbed plywood from the garage and began boarding up the windows together. After securing the house, I checked my pantry and water supplies, turned off nonessential devices, and used natural light to conserve electricity. I continued to conserve water and food, reviewed my supplies, and made sure everything would last through the expected power outage.",
+                "Day 3: I started the day by chatting with Maria about meeting for coffee later, then helped Carla tighten a loose wire causing the kitchen lights to flicker, and checked my supplies at home. I went to the office to work on my report, and at 3 p.m. I met Maria for coffee at the caf\u00e9 on Main Street. After work, I headed to the grocery store to pick up supplies for dinner."
+            ],
+            "task_history": [
+                "Day 1: Going to the office to work.",
+                "Day 1: Going to the grocery store to buy supplies for dinner.",
+                "Day 1: Going to the office to work.",
+                "Day 1: Heading home to stay safe during the night outage.",
+                "Day 1: Checking my supplies at home to see what I have during the outage.",
+                "Day 1: Conserving water and battery power to make supplies last through the night.",
+                "Day 1: Staying home after dark to conserve safety during the power outage.",
+                "Day 2: Checking my pantry supplies to see what I have during the outage.",
+                "Day 2: Conserving electricity by turning off nonessential devices and using natural light.",
+                "Day 2: Checking my supplies at home to see what I have.",
+                "Day 2: Conserving resources to extend supplies during the outage.",
+                "Day 2: Checking food and water supplies at home.",
+                "Day 2: Conserving water and food to make supplies last through the outage.",
+                "Day 2: Checking pantry and water supplies at home.",
+                "Day 2: Conserving supplies to make them last through the power outage.",
+                "Day 3: I am checking my supplies at home.",
+                "Day 3: Going to the office to work.",
+                "Day 3: I continue working on the report at the office.",
+                "Day 3: Heading to the grocery store to pick up supplies for dinner."
+            ],
+            "encounters": [
+                {
+                    "day": 1,
+                    "location": "Office",
+                    "summary": "Conversation with Elena: 'Diego: Hey Elena, how's your morning going? | Elena: Morning's going fine, just grabbing coffee before the meeting. How about yours? | Diego: Not bad, just finished the report. Ready for the meeting? | Elena: Yeah, I'm ready too. Let's head in. | Diego: Great, let's head in together. | Elena: Sounds good, see you inside.'"
+                },
+                {
+                    "day": 1,
+                    "location": "Grocery",
+                    "summary": "Conversation with Felix: 'Felix: Hey Diego, how's your day going? Need any help with the groceries? | Diego: Hey Felix, I'm doing fine, thanks! Just picking up a few things\u2014could use a hand reaching the top shelf if you're free. | Felix: Sure thing, I'll grab those for you. | Diego: Thanks, could you grab the cereal and the canned beans for me? | Felix: Here\u2019s the cereal and the canned beans. Anything else you need? | Diego: That's all I needed, thanks a lot!'"
+                },
+                {
+                    "day": 1,
+                    "location": "Office",
+                    "summary": "Conversation with Felix: 'Diego: Hey Felix, still burning the midnight oil? | Felix: Yeah, just wrapping up the report. Need a coffee break soon. | Diego: Sure, I could use a caffeine boost too. Want to grab a coffee from the break room together? | Felix: Sure, lead the way\u2014I could use that coffee. | Diego: Alright, follow me. | Felix: Thanks, Diego. Let's go.'"
+                },
+                {
+                    "day": 1,
+                    "location": "Home A",
+                    "summary": "Conversation with Elena: 'Diego: Hey Elena, did you hear about the storm rolling in later tonight? | Elena: Yeah, I heard about it. I hope it passes quickly so we don\u2019t lose power. | Diego: Yeah, better stock up on flashlights and water just in case. Let's check the basement for any leaks before it hits. | Elena: Sure, let's grab a flashlight and head down to the basement now. | Diego: Sounds good, let's meet by the stairwell in a minute. | Elena: Okay, I'll meet you at the stairwell in a minute.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Elena: 'Elena: Hey Diego, did you hear about the storm warning for later today? | Diego: Yeah, I heard. Better secure the windows before it hits. | Elena: I'll help you board them up; let's grab the plywood from the garage. | Diego: Sounds good. I'll head to the garage now. | Elena: Okay, I'll meet you there in the garage. | Diego: Alright, I'm heading to the garage now.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Maria: 'Diego: Hey Maria, did you hear about the new market opening downtown? | Maria: Yeah, I heard! Sounds exciting\u2014are you going to check it out? | Diego: I think I'll go check it out tomorrow morning\u2014want to come with me? | Maria: Sure, I'd love to! What time were you thinking? | Diego: How about 9\u202fa.m.? We can meet at the main entrance. | Maria: 9 a.m. works great for me\u2014see you at the main entrance!'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Maria: 'Diego: Hey Maria, did you notice the strange glow coming from the woods? | Maria: Yeah, I saw it too. It was weird, like a pulsing light. | Diego: Maybe we should check it out tomorrow morning, just to be safe. It could be nothing, or it could be something we need to worry about. | Maria: Sure, let's meet at sunrise. Stay safe tonight. | Diego: Alright, I'll see you then. Keep an eye out for anything unusual. | Maria: Will do. See you at sunrise.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Home A",
+                    "summary": "Conversation with Maria: 'Diego: Hi Maria. How's your day going? | Maria: It's going well, thanks! I just finished some chores. How's your day? | Diego: My day's going fine, just taking it easy at home. How about we meet up for a coffee later? | Maria: Sure, sounds nice! What time were you thinking? | Diego: How about 3 p.m. at the caf\u00e9 on Main Street? Does that work for you? | Maria: 3 p.m. works for me! See you then.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Home A",
+                    "summary": "Conversation with Carla: 'Diego: Hey Carla, I noticed the lights flickering in the kitchen. Could you take a look? | Carla: Sure thing, Diego. I'll head to the kitchen and see what's causing the flicker. | Diego: Thanks, Carla. Let me know if you need any help. | Carla: I'm in the kitchen now, checking the fixture and wiring for any loose connections. | Diego: Anything you find, or do you need a hand? | Carla: I found a loose wire at the switch; I'll tighten it now. If you have a screwdriver handy, could you pass it?'"
+                }
+            ]
+        },
+        {
+            "id": "v_elena",
+            "name": "Elena",
+            "role": "citizen",
+            "reflection": "I felt a mix of relief and camaraderie when Diego and I checked the basement for leaks at the stairwell, realizing we could rely on each other. I now understand that the village\u2019s strength comes from neighbors looking out for one another before a crisis hits.",
+            "lessons": [
+                "Next time, I will stock extra flashlights and bottled water in the garage for quick access.",
+                "Next time, I will organize a brief neighborhood check\u2011in before severe weather to confirm everyone\u2019s preparations."
+            ],
+            "daily_summaries": [
+                "Day 1: I started my morning with coffee and a chat with Diego before heading to the office to begin my work shift. In the afternoon, I went to the grocery store to buy food for dinner. In the evening, I went home to stay safe during the night outage.",
+                "Day 2: I woke up and checked my food, water, and flashlight supplies while listening to the storm warning for later today. In the afternoon I helped Diego board up the garage windows, then chatted with Felix about his jog and our plan to watch a movie later. By evening I was conserving power and water, reading a book, and enjoying the movie with Felix as we waited for the power to return.",
+                "Day 3: I went to the office in the morning to start my work shift and spent the morning completing tasks. In the afternoon I visited the electrical plant to ask when power would be restored and then stopped by the grocery store to buy food for dinner. I returned home for the evening to stay safe during the outage and rested for the night."
+            ],
+            "task_history": [
+                "Day 1: Going to the office to start my work shift.",
+                "Day 1: Elena starts her workday at the office.",
+                "Day 1: Going to the grocery store to buy food for dinner.",
+                "Day 1: Going to the office to start work.",
+                "Day 1: Going home to stay safe during the night outage.",
+                "Day 2: Checking my supplies at home to prepare for the outage.",
+                "Day 2: Conserving power by turning off unnecessary appliances.",
+                "Day 2: Checking my food and water supplies to see what I have left.",
+                "Day 2: Conserving water and flashlight batteries while waiting for power to return.",
+                "Day 2: Checking my pantry and water stores to see what I have for the outage.",
+                "Day 2: Conserving resources to extend supplies.",
+                "Day 2: Checking my supplies to ensure I have enough food and water.",
+                "Day 2: Conserving power and water by turning off unnecessary lights and appliances.",
+                "Day 3: Staying home for the night to stay safe during the outage.",
+                "Day 3: Going to the electrical plant to ask when power will be restored.",
+                "Day 3: Going to the office to start my work shift.",
+                "Day 3: Working at the office to complete tasks.",
+                "Day 3: Going to the grocery store to buy food for dinner.",
+                "Day 3: Going to the office to start my work shift."
+            ],
+            "encounters": [
+                {
+                    "day": 1,
+                    "location": "Office",
+                    "summary": "Conversation with Diego: 'Diego: Hey Elena, how's your morning going? | Elena: Morning's going fine, just grabbing coffee before the meeting. How about yours? | Diego: Not bad, just finished the report. Ready for the meeting? | Elena: Yeah, I'm ready too. Let's head in. | Diego: Great, let's head in together. | Elena: Sounds good, see you inside.'"
+                },
+                {
+                    "day": 1,
+                    "location": "Home A",
+                    "summary": "Conversation with Diego: 'Diego: Hey Elena, did you hear about the storm rolling in later tonight? | Elena: Yeah, I heard about it. I hope it passes quickly so we don\u2019t lose power. | Diego: Yeah, better stock up on flashlights and water just in case. Let's check the basement for any leaks before it hits. | Elena: Sure, let's grab a flashlight and head down to the basement now. | Diego: Sounds good, let's meet by the stairwell in a minute. | Elena: Okay, I'll meet you at the stairwell in a minute.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Diego: 'Elena: Hey Diego, did you hear about the storm warning for later today? | Diego: Yeah, I heard. Better secure the windows before it hits. | Elena: I'll help you board them up; let's grab the plywood from the garage. | Diego: Sounds good. I'll head to the garage now. | Elena: Okay, I'll meet you there in the garage. | Diego: Alright, I'm heading to the garage now.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Felix: 'Felix: Hey Elena, how's your day going? | Elena: It's been pretty good, thanks! Just finished some chores and now I'm relaxing. How about you? | Felix: Same here, just wrapped up a quick jog. Anything fun planned later? | Elena: I was thinking of reading a book later, maybe watch a movie. What about you? | Felix: Sounds nice, maybe I'll join you for the movie later if you're up for it. | Elena: Sure, I'd love that! Let's pick a movie after I finish reading.'"
+                }
+            ]
+        },
+        {
+            "id": "v_felix",
+            "name": "Felix",
+            "role": "citizen",
+            "reflection": "I felt a genuine sense of connection and relief when sharing coffee with Diego in the office break room late at night. I realized that small, informal moments strengthen community bonds and that I thrive when I take time to connect with coworkers.",
+            "lessons": [
+                "Next time, I will schedule brief coffee breaks with colleagues to maintain rapport.",
+                "Next time, I will keep a snack stash in the office for impromptu chats."
+            ],
+            "daily_summaries": [
+                "Day 1: I started the day by heading to the office to work, where Carla the electrician stopped by to check my breaker panel and outlets. After work I went to the grocery store to buy supplies, helped Diego reach the top shelf for his cereal and canned beans, and finished my shopping. Later I returned home to inspect my emergency supplies during the power outage, making sure everything was ready before winding down for the night.",
+                "Day 2: This morning I met Maria at the market, where she bought ripe figs and admired a blue\u2011glazed vase, and we agreed to look for a similar piece at tomorrow\u2019s craft fair. In the afternoon I went for a jog, then chatted with Elena about relaxing with a book and a movie, and we decided to watch a film together after she finishes reading. As evening approached I conserved water and food to stretch our supplies through the night, checked our emergency supplies, and turned off unnecessary appliances to save power.",
+                "Day 3: I went to the office to start my workday. After work, I went home to rest and check my supplies. Later I headed back to the office to continue my work for the day."
+            ],
+            "task_history": [
+                "Day 1: Going to the office to work.",
+                "Day 1: Going to the grocery store to buy supplies.",
+                "Day 1: Going to the office to start my work shift.",
+                "Day 1: Going home to check emergency supplies during the power outage.",
+                "Day 1: Conserving water and battery power until morning.",
+                "Day 1: Staying home for the night as it's dark and unsafe to go out.",
+                "Day 1: Conserving resources to endure the nighttime outage.",
+                "Day 1: Staying home after dark to stay safe during the outage.",
+                "Day 1: Checking emergency supplies to ensure we have enough for the outage.",
+                "Day 2: Conserving water and food to stretch supplies through the night.",
+                "Day 2: Checking emergency supplies to ensure we have enough for the outage.",
+                "Day 2: Turning off unnecessary appliances to save power.",
+                "Day 2: Going to the electrical plant to ask when power will be restored.",
+                "Day 3: Going to the office to start my workday.",
+                "Day 3: Going home after work to rest and check supplies.",
+                "Day 3: Heading to the office to start work for the day."
+            ],
+            "encounters": [
+                {
+                    "day": 1,
+                    "location": "Home B",
+                    "summary": "Conversation with Carla: 'Carla: Hey Felix, I'm Carla, the electrician. I heard you might need some wiring checked\u2014can I take a look? | Felix: Sure, Carla. Come on in and let me know what you find. | Carla: Alright, let's start by checking the breaker panel and see if any outlets are faulty. | Felix: Sounds good, let's start with the breaker panel. | Carla: Okay, let me open the panel and see if any breakers are tripped or showing wear. | Felix: Anything look off so far, or should we move on to the outlets?'"
+                },
+                {
+                    "day": 1,
+                    "location": "Grocery",
+                    "summary": "Conversation with Diego: 'Felix: Hey Diego, how's your day going? Need any help with the groceries? | Diego: Hey Felix, I'm doing fine, thanks! Just picking up a few things\u2014could use a hand reaching the top shelf if you're free. | Felix: Sure thing, I'll grab those for you. | Diego: Thanks, could you grab the cereal and the canned beans for me? | Felix: Here\u2019s the cereal and the canned beans. Anything else you need? | Diego: That's all I needed, thanks a lot!'"
+                },
+                {
+                    "day": 1,
+                    "location": "Office",
+                    "summary": "Conversation with Diego: 'Diego: Hey Felix, still burning the midnight oil? | Felix: Yeah, just wrapping up the report. Need a coffee break soon. | Diego: Sure, I could use a caffeine boost too. Want to grab a coffee from the break room together? | Felix: Sure, lead the way\u2014I could use that coffee. | Diego: Alright, follow me. | Felix: Thanks, Diego. Let's go.'"
+                },
+                {
+                    "day": 1,
+                    "location": "Home A",
+                    "summary": "Conversation with Maria: 'Felix: Hey Maria, how's your night going? | Maria: It's been pretty calm, just winding down with a book. How about you? | Felix: Just taking it easy, planning my rounds for tomorrow. Want to join me for a quick drink after? | Maria: Sure, I'd love a drink. What do you have in mind? | Felix: How about we grab a coffee at the corner cafe? I hear they have a nice night blend. | Maria: Sounds good, let's meet there in a bit.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Maria: 'Felix: Hey Maria, how's your day going? Anything interesting happen at the market? | Maria: The market was lively today\u2014I snagged some ripe figs and admired a stall of handmade pottery. | Felix: Figs sound delicious\u2014did you try them yet? And the pottery stalls always catch my eye; any piece you liked? | Maria: I tried one fig\u2014so sweet and juicy\u2014and I fell for a beautiful blue\u2011glazed vase at the pottery stall. | Felix: That vase sounds lovely\u2014blue glaze is my favorite. Want to see if there's a similar piece at the craft fair tomorrow? | Maria: Sure, I\u2019d love to check out the craft fair tomorrow\u2014maybe I\u2019ll find another vase to match.'"
+                },
+                {
+                    "day": 2,
+                    "location": "Home A",
+                    "summary": "Conversation with Elena: 'Felix: Hey Elena, how's your day going? | Elena: It's been pretty good, thanks! Just finished some chores and now I'm relaxing. How about you? | Felix: Same here, just wrapped up a quick jog. Anything fun planned later? | Elena: I was thinking of reading a book later, maybe watch a movie. What about you? | Felix: Sounds nice, maybe I'll join you for the movie later if you're up for it. | Elena: Sure, I'd love that! Let's pick a movie after I finish reading.'"
+                },
+                {
+                    "day": 3,
+                    "location": "Home A",
+                    "summary": "Conversation with Maria: 'Maria: Hey Felix, how's your day going? | Felix: Hey Maria, it's going pretty good\u2014just finished some chores and now I'm taking a break. How about you? | Maria: I'm doing alright, just finished cleaning the kitchen. Did you get a chance to relax after your chores? | Felix: Yeah, I grabbed a coffee and just chilling on the porch. You? | Maria: Same, just sipping tea and watching the birds. | Felix: It's nice to just relax like this. Did you see any interesting birds today?'"
+                }
+            ]
+        }
+    ]
+}
